@@ -1,0 +1,36 @@
+// header styles start
+
+.site-header{
+    padding: 35px 0 29px ;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header__left-part{
+    display: flex;
+    align-items: start;
+    gap: 278px;
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 65px;
+    a{
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: $color-555;
+        transition: all 0.3s;
+        &:hover{
+             color: $color-text;
+             transform: scale(1.2);
+        }
+    }
+}

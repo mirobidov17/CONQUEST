@@ -1,0 +1,56 @@
+.popular-section{
+    background-color: $color-white;
+    margin-bottom: 86px;
+}
+
+.popular-title{
+    text-align: center;
+    padding: 79px 0 52px;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-weight: 400;
+    color: $color-text;
+}
+
+.popular-list{
+    display: flex;
+    gap: 34px;
+}
+
+.popular-item{
+    background-color: $color-back;
+    width: 370px;
+    height: 467px;
+    h4{
+        padding: 40px 220px 10px 40px;
+        font-weight: 700;
+        font-size: 14px;
+        letter-spacing: 3%;
+        line-height: 173%;
+        color: $color-text;
+    }
+
+    strong{
+        font-family: "Prata" , serif;
+        padding: 10px 287px 347px 40px;
+        font-size: 12px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        font-weight: 400;
+        color: $color-text;
+    }
+
+    img{
+        margin-left: 28px;
+    }
+
+    h5{
+        padding: 19px 190px 40px 88px;
+        font-size: 16px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        font-weight: 400;
+        color: $color-text;
+    }
+}

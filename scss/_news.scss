@@ -1,0 +1,40 @@
+.news-section{
+    background-color: $color-white;
+}
+
+.news{
+    display: flex;
+}
+
+.news__left-part{
+    h2{
+        margin-top: 140px;
+        margin-bottom: 40px;
+        font-size: 32px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        font-weight: 400;
+        color: $color-text;
+    }
+
+    p{
+        font-size: 16px;
+        line-height: 170%;
+        letter-spacing: 0%;
+        font-weight: 400;
+        color: $color-444;
+        width: 376px;
+        span {
+            font-size: 16px;
+            line-height: 170%;
+            letter-spacing: 0%;
+            font-weight: 700;
+            color: $color-444;
+        }
+        margin-bottom: 118px;
+    }
+}
+
+.news-img{
+    padding: 81px 0 90px 71px;
+}

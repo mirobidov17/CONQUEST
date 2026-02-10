@@ -1,0 +1,59 @@
+
+.hero-section{
+    background-image: url(../images/Group\ 1.svg);
+    background-repeat: no-repeat;
+    background-position: right center;
+}
+.hero{
+     display: flex;
+}
+
+.hero__left-part{
+    padding: 236px 0 236px 80px;
+}
+
+.hero-title{
+    font-size: 45px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-weight: 400;
+    color: $color-text;
+    margin-bottom: 16px;
+}
+
+.hero-info{
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-weight: 400;
+    color: $color-text;
+    margin-bottom: 39px;
+}
+
+.hero-text{
+    font-size: 14px;
+    line-height: 152%;
+    letter-spacing: 0%;
+    font-weight: 300;
+    color: $color-text;
+    width: 258px;
+    margin-bottom: 64px;
+}
+
+.hero-btn{
+    padding: 20px 38px;
+    background-color: $color-444;
+    border: 2px solid $color-444;
+    width: 205px;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 5%;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: $color-white;
+    transition: all 0.3s;
+    &:hover{
+        background-color: transparent;
+        color: $color-444;
+    }
+}

@@ -1,0 +1,50 @@
+.quality-section{
+    background-color: #F7F5EF;
+}
+
+.quality{
+    display: flex;
+}
+
+.quality__left-part{
+    padding: 52px 69px 53px 0;
+}
+
+.quality__right-part{
+    padding: 149px 283px 136px 0;
+
+    h2{
+        font-size: 32px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        font-weight: 400;
+        color: $color-text;
+        margin-bottom: 38px;
+    }
+
+    p{
+        font-size: 16px;
+        line-height: 150%;
+        letter-spacing: 0%;
+        font-weight: 400;
+        color: $color-444;
+        margin-bottom: 45px;
+        width: 376px;
+    }
+
+    button{
+        padding: 26px 38px;
+        border: 2px solid #D4B098;
+        font-weight: 500;
+        line-height: 100%;
+        letter-spacing: 5%;
+        font-size: 12px;
+        color:$color-white;
+        background-color: #D4B098;
+        transition: all 0.3s;
+        &:hover{
+            background-color: transparent;
+            color: #D4B098;
+        }
+    }
+}
